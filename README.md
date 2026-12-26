@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./hood_v4_dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./hood_v4_light.svg" />
-    <img alt="agnish-dev GitHub profile ASCII art" src="./hood_v4_dark.svg" width="460" />
+    <img alt="agnish-dev GitHub profile ASCII art" src="./hood_v4_dark.svg" width="580" />
   </picture>
 </div>
 
