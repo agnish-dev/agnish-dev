@@ -8,7 +8,7 @@
 
 <br />
 
-# Hi, I'm Agnish
+# Hi! Agnish here
 
 Just a college student with a passion to build innovative ideas.
 
