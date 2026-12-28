@@ -38,7 +38,7 @@ Just a college student with a passion to build innovative ideas.
 
 ---
 
-<h3 align="center">📫 Connect with Me</h3>
+<h3 align="center">📫 Let's Connect</h3>
 
 <p align="center">
   <a href="https://www.instagram.com/hey_agnish" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./icon_instagram_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./icon_instagram_light.svg" /><img alt="Instagram" src="./icon_instagram_dark.svg" width="44" height="44" /></picture></a>
