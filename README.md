@@ -15,9 +15,9 @@ Just a college student with a passion to build innovative ideas.
 ---
 
 ### 🎯 Currently Focused On
-- Competitive programming & Data Structures and Algorithms (LeetCode in Java & Python)
-- Deep Learning, Natural Language Processing, and Cloud Computing
-- Clean, modern UI/UX and interactive front-end experiences
+- Contributing to **Open Source** projects and collaborating with the developer community
+- **Backend Development** — building scalable APIs, services, and reliable system architectures
+- **DevOps** — CI/CD pipelines, containerization, automation, and cloud deployments
 
 ---
 
