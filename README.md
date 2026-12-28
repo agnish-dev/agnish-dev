@@ -24,6 +24,8 @@ Just a college student with a passion to build innovative ideas.
 - **DevOps**  
   I'm learning how to take a project smoothly from my laptop to the real world without everything falling apart on deployment. From automating builds and tests with CI/CD to working with containers and cloud servers, I like making the shipping process simple and reliable.
 
+ I focus on these simply because I genuinely enjoy the work. 
+
 ---
 
 <div align="center">
