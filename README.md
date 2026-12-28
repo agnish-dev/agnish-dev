@@ -15,9 +15,14 @@ Just a college student with a passion to build innovative ideas.
 ---
 
 ### 🎯 Currently Focused On
-- Contributing to **Open Source** projects and collaborating with the developer community
-- **Backend Development** — building scalable APIs, services, and reliable system architectures
-- **DevOps** — CI/CD pipelines, containerization, automation, and cloud deployments
+- **Open Source**  
+  I enjoy digging into other people's codebases, picking up issues, and learning how real-world projects are built and maintained. Even small bug fixes and pull requests have taught me a lot about writing cleaner code and working well with other developers.
+
+- **Backend Development**  
+  I spend most of my time figuring out how things work behind the scenes: designing APIs, structuring databases, and making sure the server stays fast and doesn't break when things get busy. There's something really satisfying about building the invisible logic that holds an entire app together.
+
+- **DevOps**  
+  I'm learning how to take a project smoothly from my laptop to the real world without everything falling apart on deployment. From automating builds and tests with CI/CD to working with containers and cloud servers, I like making the shipping process simple and reliable.
 
 ---
 
